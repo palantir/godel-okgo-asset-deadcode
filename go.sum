@@ -60,8 +60,8 @@ github.com/palantir/amalgomate v1.64.0 h1:2zxiRb5tKEJhaJlHhGSL+PXNJAXztt+sbajrcz
 github.com/palantir/amalgomate v1.64.0/go.mod h1:W4f+njzKUHgz0LuyBogrqyImo7Aze07fbnYpvpxqGF4=
 github.com/palantir/godel/v2 v2.208.0 h1:WYcyBOa+gXiTzM8b0UvEoE3ojvIWRncrXMzNpbP7b/o=
 github.com/palantir/godel/v2 v2.208.0/go.mod h1:wVuHEzNfraaNqwVZX3CtmJpddYTCHr417sNVtCo0vjo=
-github.com/palantir/okgo v1.77.0 h1:qWY09rvofvihP5pkBCfUGkMmMFoI/ubSgDPsqCEBCYM=
-github.com/palantir/okgo v1.77.0/go.mod h1:3sVBmb7o0mU0FOX0BNNq8zeDwvWgM0BTgLTFzl1OnTw=
+github.com/palantir/okgo v1.78.0 h1:CLwQRwt6SnpAMr+ttP+WDFDAQONAIEhXV3K2qHU6ylc=
+github.com/palantir/okgo v1.78.0/go.mod h1:34w9G1ZJ8Dobb7//rpoUfCfJMxDfoBS9JorBylPGXs0=
 github.com/palantir/pkg v1.4.0 h1:ftQ+tA5IKi6CRTMRDvd22ASJBqTZMgq/inMoUX3sqbI=
 github.com/palantir/pkg v1.4.0/go.mod h1:Uh49K41jSCVXcWhC/5ccr5PpWgcZXqF9L/aEvGZEKUE=
 github.com/palantir/pkg/cobracli v1.4.0 h1:pMSAaz3rzfkVuaGgOmrgqMkDefizoHdcXtzUroFf5u8=
